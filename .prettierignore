@@ -1,0 +1,6 @@
+# markdownlint owns Markdown; Prettier would re-pad tables against the repository's table style.
+*.md
+pnpm-lock.yaml
+# Backlog.md rewrites its own files on every command, so formatting them only causes churn.
+backlog.config.yml
+backlog/
